@@ -143,6 +143,25 @@ export const flipWinding = primitive => {
 }
 
 /**
+ * Runs vtf-to-webp.py on `jobs`; returns its result for each job's `out`. The jobs go in a file
+ * (`jobsFile`): on a piped stdin, Python rarely (1 in ~1,700 runs) got all its input but never
+ * the end of it, and waited forever.
+ */
+export function vtfToWebp(jobs, jobsFile) {
+  fs.mkdirSync(path.dirname(jobsFile), { recursive: true })
+  fs.writeFileSync(jobsFile, JSON.stringify(jobs))
+  const script = path.join(repoRoot, 'scripts/viewmodels/vtf-to-webp.py')
+  const python = spawnSync('python3', ['-I', script, jobsFile], {
+    encoding: 'utf8',
+    maxBuffer: 64 * 1024 * 1024,
+    timeout: 30 * 60 * 1000, // the biggest batch, every viewmodel, takes well under 10
+  })
+  if (python.status !== 0)
+    throw new Error(`texture conversion failed: ${python.error?.message ?? python.stderr}`)
+  return JSON.parse(python.stdout)
+}
+
+/**
  * Converts every texture the plans name to WebP no larger than `size`, in one Python run, into
  * `dir`; returns per VTF path its WebP file and whether it kept an alpha channel.
  */
@@ -165,13 +184,7 @@ export function convertTextures(vpks, plans, dir, size) {
     }
   }
   if (!jobs.size) return new Map()
-  const python = spawnSync(
-    'python3',
-    ['-I', path.join(repoRoot, 'scripts/viewmodels/vtf-to-webp.py')],
-    { input: JSON.stringify([...jobs.values()]), encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }
-  )
-  if (python.status !== 0) throw new Error(`texture conversion failed: ${python.stderr}`)
-  const results = JSON.parse(python.stdout)
+  const results = vtfToWebp([...jobs.values()], path.join(dir, 'texture-jobs.json'))
   const out = new Map()
   for (const [vtf, job] of jobs) {
     const r = results[job.out]

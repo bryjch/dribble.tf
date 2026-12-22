@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Converts VTF textures to WebP for the viewmodel build (build-viewmodels.mjs).
 
-Reads a JSON list of {"vtf": path, "out": path, "max": pixels, "alpha": bool} on stdin, converts
-each one whose output is missing, scaled down so neither side exceeds `max` and keeping the alpha
-channel only when `alpha` asks for it, and prints a JSON object mapping each output path to
-{"alpha": bool} or {"error": message}.
+Reads a JSON list of {"vtf": path, "out": path, "max": pixels, "alpha": bool} from the file named
+by its argument, converts each one whose output is missing, scaled down so neither side exceeds
+`max` and keeping the alpha channel only when `alpha` asks for it, and prints a JSON object mapping
+each output path to {"alpha": bool} or {"error": message}.
 
 Jobs with "sky": true are faces of one skybox (with "face": lf, rt, ft, bk, up or dn), written
 square and all the same size. TF2's side faces are often half height: the game draws them over
@@ -83,7 +83,8 @@ def sky_faces(jobs, results):
 
 
 def main():
-    jobs = json.load(sys.stdin)
+    with open(sys.argv[1], encoding='utf8') as handle:
+        jobs = json.load(handle)
     results = {}
     sky_faces([job for job in jobs if job.get('sky')], results)
     for job in jobs:
