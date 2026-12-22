@@ -9,6 +9,8 @@ import { rememberOpenedDemo, findSavedDemo, readSavedDemo, saveDemo } from '@uti
 //
 //   /?demo=693769                       a demos.tf id, resolved via their public API
 //   /?demoUrl=https://…/foo.dem         a direct .dem URL
+//   …&map=koth_product_final            optional, with ?demoUrl=: the demo's map, so the scene
+//                                        loads it while the demo downloads
 //   …&tick=1000                         optional tick to seek to once loaded
 //
 // This makes dribble.tf linkable from anywhere a demo is referenced — match pages,
@@ -126,7 +128,11 @@ export const resolveUrlDemoAction = async (): Promise<UrlDemoRequest | null> => 
       request = { url: data.url, name: data.name ?? `${demoId}.dem`, map: data.map, tick, demoId }
     } else {
       const url = explicitUrl as string
-      request = { url, name: decodeURIComponent(url.split('/').pop() ?? 'demo.dem'), tick }
+      // A plain file has no record naming its map, so the linking page can say (?map=).
+      // Without it the empty scene boots the default map while the demo downloads, and is left
+      // showing it if the download fails.
+      const map = params.get('map')?.trim() || undefined
+      request = { url, name: decodeURIComponent(url.split('/').pop() ?? 'demo.dem'), map, tick }
     }
 
     if (!isFetchableUrl(request.url)) throw new Error("That isn't a web link.")
