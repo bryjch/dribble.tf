@@ -42,6 +42,7 @@ import {
   materialPlan,
   readMaterial,
   repoRoot,
+  vtfToWebp,
 } from '../lib/source-models.mjs'
 
 // Bump to rebuild every map (a change to what this script writes or how).
@@ -377,12 +378,7 @@ function skyFaces(vpks, skyName) {
     fs.writeFileSync(local, bytes)
     jobs.push({ face, vtf: local, out: path.join(workDir, `${face}.webp`), max: SKY_TEXTURE_SIZE, sky: true })
   }
-  const python = spawnSync('python3', ['-I', path.join(repoRoot, 'scripts/viewmodels/vtf-to-webp.py')], {
-    input: JSON.stringify(jobs),
-    encoding: 'utf8',
-  })
-  if (python.status !== 0) throw new Error(`sky conversion failed: ${python.stderr}`)
-  const results = JSON.parse(python.stdout)
+  const results = vtfToWebp(jobs, path.join(workDir, 'texture-jobs.json'))
   const failed = jobs.find(job => results[job.out]?.error)
   if (failed) {
     console.warn(`  ! sky ${skyName}: ${results[failed.out].error}`)

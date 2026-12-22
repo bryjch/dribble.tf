@@ -3194,6 +3194,27 @@
       "files": 427,
       "bytes": 30130243
     },
+    "pl_badwater": {
+      "bspSha256": "68654502abf02c205862fa034403f581a9df9d3131793e7fbf7bef926c61ac48",
+      "bspBytes": 16619247,
+      "builtAt": "2026-12-22T11:25:56.461Z",
+      "builtWith": {
+        "converter": "bsp-to-glb",
+        "revision": "7b7f7fc803b65e53791d3fc6eab04c0a2e355c6c",
+        "build": "7b7f7fc803b65e53791d3fc6eab04c0a2e355c6c+e379764e02",
+        "pipeline": 2,
+        "textureScale": 0.5,
+        "textureLimit": 1024,
+        "propTextureSize": 512
+      },
+      "skybox": "sky_hydro_01",
+      "mapJson": {
+        "sha256": "0b62e7c2aad8f22272e344fe6802929e5b7f7d7ae00096863d2995b74cc6a490",
+        "bytes": 32577
+      },
+      "files": 430,
+      "bytes": 21972606
+    },
     "pl_barnblitz_pro6": {
       "bspSha256": "f4028eb3d08ee16dcc44b10d91f6e303aa79a38c0c44e71d915699e2ca3d93da",
       "bspBytes": 60185959,
@@ -4266,5 +4287,5 @@
       "bytes": 4318838
     }
   },
-  "updatedAt": "2026-12-22T11:50:16.086Z"
+  "updatedAt": "2026-12-22T13:07:59.374Z"
 }
