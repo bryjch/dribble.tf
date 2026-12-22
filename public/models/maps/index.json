@@ -86,6 +86,27 @@
       "files": 219,
       "bytes": 10345608
     },
+    "cp_alloy_rc2a": {
+      "bspSha256": "d231601e1c432db2b38531d6859b572d324b57f72a68d8940e74c605f7306870",
+      "bspBytes": 23630123,
+      "builtAt": "2026-12-22T10:07:10.997Z",
+      "builtWith": {
+        "converter": "bsp-to-glb",
+        "revision": "7b7f7fc803b65e53791d3fc6eab04c0a2e355c6c",
+        "build": "7b7f7fc803b65e53791d3fc6eab04c0a2e355c6c+e379764e02",
+        "pipeline": 2,
+        "textureScale": 0.5,
+        "textureLimit": 1024,
+        "propTextureSize": 512
+      },
+      "skybox": "sky_fever_01",
+      "mapJson": {
+        "sha256": "b89f78cfb531046b9ab5c8c954609b45f366cc80077594641d9c8afa4a900f97",
+        "bytes": 34427
+      },
+      "files": 463,
+      "bytes": 19931685
+    },
     "cp_alloy_rc3": {
       "bspSha256": "cf196143fcb9d2237804e2ed1503ab8521639105bfc21d2203e0218904343051",
       "bspBytes": 23537160,
@@ -779,6 +800,27 @@
       "files": 445,
       "bytes": 27727430
     },
+    "cp_passage_a14b": {
+      "bspSha256": "4358cd096df1828c4be701894a1b445bd834394ded3975e07c5e9188cf320471",
+      "bspBytes": 22603666,
+      "builtAt": "2026-12-22T10:04:51.044Z",
+      "builtWith": {
+        "converter": "bsp-to-glb",
+        "revision": "7b7f7fc803b65e53791d3fc6eab04c0a2e355c6c",
+        "build": "7b7f7fc803b65e53791d3fc6eab04c0a2e355c6c+e379764e02",
+        "pipeline": 2,
+        "textureScale": 0.5,
+        "textureLimit": 1024,
+        "propTextureSize": 512
+      },
+      "skybox": "sky_hydro_01",
+      "mapJson": {
+        "sha256": "e9ee8541c2ffd45ef859e9422a13319e984ff9c97e56189aa139ee0246a65459",
+        "bytes": 21730
+      },
+      "files": 304,
+      "bytes": 20203131
+    },
     "cp_passage_b1a": {
       "bspSha256": "889774e0f06479dbc2eab08937941bdf0318105222e0ff710a779f9143c8b677",
       "bspBytes": 23581558,
@@ -1430,6 +1472,27 @@
       "files": 124,
       "bytes": 8063233
     },
+    "ctf_turbine_pro_rc4": {
+      "bspSha256": "24af5f074820d510f8be9da3c93f2c3039b20d6c7f962c952e49a90301989167",
+      "bspBytes": 23863584,
+      "builtAt": "2026-12-22T10:03:54.283Z",
+      "builtWith": {
+        "converter": "bsp-to-glb",
+        "revision": "7b7f7fc803b65e53791d3fc6eab04c0a2e355c6c",
+        "build": "7b7f7fc803b65e53791d3fc6eab04c0a2e355c6c+e379764e02",
+        "pipeline": 2,
+        "textureScale": 0.5,
+        "textureLimit": 1024,
+        "propTextureSize": 512
+      },
+      "skybox": "sky_tf2_04",
+      "mapJson": {
+        "sha256": "6afe933f8e00b9b76b8af9858378916f860c9244331843ad161ec33deed711b2",
+        "bytes": 14734
+      },
+      "files": 196,
+      "bytes": 8600360
+    },
     "koth_airfield_b7": {
       "bspSha256": "1062ff3817640c3cc6af288a735ad6b20526043a5584223e347a1b86f229e860",
       "bspBytes": 40784963,
@@ -1450,6 +1513,27 @@
       },
       "files": 341,
       "bytes": 16212984
+    },
+    "koth_arctic_b9": {
+      "bspSha256": "c414854ea1f5301eb188a03f4ad9cc0b3450b36de6facfcada277d4a70cca8d7",
+      "bspBytes": 38386128,
+      "builtAt": "2026-12-22T10:02:02.602Z",
+      "builtWith": {
+        "converter": "bsp-to-glb",
+        "revision": "7b7f7fc803b65e53791d3fc6eab04c0a2e355c6c",
+        "build": "7b7f7fc803b65e53791d3fc6eab04c0a2e355c6c+e379764e02",
+        "pipeline": 2,
+        "textureScale": 0.5,
+        "textureLimit": 1024,
+        "propTextureSize": 512
+      },
+      "skybox": "sky_trainnight_01",
+      "mapJson": {
+        "sha256": "e826fdac69ab5d4eafbbc9bf1273855b128fc6f51c06d9fb07e65249f3ed919a",
+        "bytes": 24850
+      },
+      "files": 330,
+      "bytes": 15903388
     },
     "koth_ashville_final": {
       "bspSha256": "7ee628d4cef0cc647a093188b2cabc4870031b45e6148f685e47969503367ae5",
@@ -1513,6 +1597,27 @@
       },
       "files": 302,
       "bytes": 14683113
+    },
+    "koth_badlands": {
+      "bspSha256": "24b0646242e374118ab3f456705cc095e41f2f1eba01d016efff8f80556f92d8",
+      "bspBytes": 52963576,
+      "builtAt": "2026-12-22T10:03:44.579Z",
+      "builtWith": {
+        "converter": "bsp-to-glb",
+        "revision": "7b7f7fc803b65e53791d3fc6eab04c0a2e355c6c",
+        "build": "7b7f7fc803b65e53791d3fc6eab04c0a2e355c6c+e379764e02",
+        "pipeline": 2,
+        "textureScale": 0.5,
+        "textureLimit": 1024,
+        "propTextureSize": 512
+      },
+      "skybox": "sky_badlands_01",
+      "mapJson": {
+        "sha256": "6b128fa7598a3b12b8b5f96bbceb343d95901458a5afedde67ac892fe497566e",
+        "bytes": 18472
+      },
+      "files": 271,
+      "bytes": 14187093
     },
     "koth_bagel_event": {
       "bspSha256": "044ccc2317637f6722e350cee61033db1471c7b4af1dbece52decb2addf79e0e",
@@ -1724,6 +1829,27 @@
       "files": 241,
       "bytes": 16614563
     },
+    "koth_coalplant_b8": {
+      "bspSha256": "b2aa6987cf1267c0bb6bc101c271c6ff5df7fa142b33e8d991c70a8eccbaf5cb",
+      "bspBytes": 17355304,
+      "builtAt": "2026-12-22T10:06:44.281Z",
+      "builtWith": {
+        "converter": "bsp-to-glb",
+        "revision": "7b7f7fc803b65e53791d3fc6eab04c0a2e355c6c",
+        "build": "7b7f7fc803b65e53791d3fc6eab04c0a2e355c6c+e379764e02",
+        "pipeline": 2,
+        "textureScale": 0.5,
+        "textureLimit": 1024,
+        "propTextureSize": 512
+      },
+      "skybox": "sky_alpinestorm_01",
+      "mapJson": {
+        "sha256": "6a2faeb517aa3cabf69be65617307d647842518a8040b0a9d3f935ce61e43548",
+        "bytes": 26980
+      },
+      "files": 362,
+      "bytes": 15792678
+    },
     "koth_cornyard_b3a": {
       "bspSha256": "c82c99fe0e568ca82fc40aa8f348353cfcaa26c6b7e96b5fff4ac0bb8513bbd9",
       "bspBytes": 9873460,
@@ -1871,6 +1997,27 @@
       "files": 235,
       "bytes": 11013280
     },
+    "koth_highpass": {
+      "bspSha256": "5ba831e9b1f34885fcd9907f6bda3daf8cf18e9c97557407ced71355f8e766ae",
+      "bspBytes": 26385650,
+      "builtAt": "2026-12-22T10:06:45.877Z",
+      "builtWith": {
+        "converter": "bsp-to-glb",
+        "revision": "7b7f7fc803b65e53791d3fc6eab04c0a2e355c6c",
+        "build": "7b7f7fc803b65e53791d3fc6eab04c0a2e355c6c+e379764e02",
+        "pipeline": 2,
+        "textureScale": 0.5,
+        "textureLimit": 1024,
+        "propTextureSize": 512
+      },
+      "skybox": "sky_hydro_01",
+      "mapJson": {
+        "sha256": "56854799a7f25af7724f41f3db889611f6970f98133f8f048682a479827e3b30",
+        "bytes": 37323
+      },
+      "files": 511,
+      "bytes": 25780734
+    },
     "koth_jamram_rc1b": {
       "bspSha256": "db8fdc31d9129effa0601ae5578e5646fb594552d51318bcd5788df8041a7ded",
       "bspBytes": 37440786,
@@ -1997,6 +2144,27 @@
       "files": 291,
       "bytes": 12783698
     },
+    "koth_maple_ridge_rc2": {
+      "bspSha256": "f7cb06904584ee9005f486348090409bd160deb48114b82b2c8e0318bc063264",
+      "bspBytes": 17742278,
+      "builtAt": "2026-12-22T10:06:10.275Z",
+      "builtWith": {
+        "converter": "bsp-to-glb",
+        "revision": "7b7f7fc803b65e53791d3fc6eab04c0a2e355c6c",
+        "build": "7b7f7fc803b65e53791d3fc6eab04c0a2e355c6c+e379764e02",
+        "pipeline": 2,
+        "textureScale": 0.5,
+        "textureLimit": 1024,
+        "propTextureSize": 512
+      },
+      "skybox": "sky_earlymorning_02",
+      "mapJson": {
+        "sha256": "6f0348a354c8d37343eba55a980825f34c09e13c7bb7d28789f0e14ca1cbc013",
+        "bytes": 25680
+      },
+      "files": 341,
+      "bytes": 13173925
+    },
     "koth_pro_viaduct_rc4": {
       "bspSha256": "8d4cfda30758f3910cd49fefef3f62ad222516ffd7bca9c85fcfc0c296255e9b",
       "bspBytes": 37080685,
@@ -2122,6 +2290,27 @@
       },
       "files": 186,
       "bytes": 11240136
+    },
+    "koth_proplant_v8": {
+      "bspSha256": "9e8c097c65cd1a7e5e824cd2258bf586d25c1e2f95bfb1483244fa4ed16bbaa1",
+      "bspBytes": 15960094,
+      "builtAt": "2026-12-22T10:07:09.202Z",
+      "builtWith": {
+        "converter": "bsp-to-glb",
+        "revision": "7b7f7fc803b65e53791d3fc6eab04c0a2e355c6c",
+        "build": "7b7f7fc803b65e53791d3fc6eab04c0a2e355c6c+e379764e02",
+        "pipeline": 2,
+        "textureScale": 0.5,
+        "textureLimit": 1024,
+        "propTextureSize": 512
+      },
+      "skybox": "sky_trainyard_01",
+      "mapJson": {
+        "sha256": "e98e194a6a4ecb3c44fdb2e0f7d09dabe7820d1b0d208ee8182010f6380d94ff",
+        "bytes": 27031
+      },
+      "files": 352,
+      "bytes": 14970077
     },
     "koth_proside_v1": {
       "bspSha256": "b9c412855f86b767eb5cfe6179f71647c243555db3ff9711d0dce9453edb859e",
@@ -2500,6 +2689,27 @@
       },
       "files": 151,
       "bytes": 7633504
+    },
+    "pass_arena2_b14b": {
+      "bspSha256": "e03561e69cb95e423f7b7909ff859d2420af903dbb2aa1620f22ee6edfe1bcdc",
+      "bspBytes": 14246765,
+      "builtAt": "2026-12-22T10:09:18.683Z",
+      "builtWith": {
+        "converter": "bsp-to-glb",
+        "revision": "7b7f7fc803b65e53791d3fc6eab04c0a2e355c6c",
+        "build": "7b7f7fc803b65e53791d3fc6eab04c0a2e355c6c+e379764e02",
+        "pipeline": 2,
+        "textureScale": 0.5,
+        "textureLimit": 1024,
+        "propTextureSize": 512
+      },
+      "skybox": null,
+      "mapJson": {
+        "sha256": "e051a5e9b2a94aeb3e98e6ffdd67ab6c3c728f524d3702bca353e3e431cbc54a",
+        "bytes": 14310
+      },
+      "files": 195,
+      "bytes": 11988431
     },
     "pass_arena2_b15": {
       "bspSha256": "cc5339968b9cbbc36b2b52af6e924a936ed4c1f2ec58fbad3d54cda0bfcf9790",
@@ -3026,6 +3236,27 @@
       "files": 399,
       "bytes": 27909528
     },
+    "pl_borneo": {
+      "bspSha256": "877ea209975b48d18aa710d6f850f96d6cf5880db3fbb9630afb985fdc60f9e7",
+      "bspBytes": 25120725,
+      "builtAt": "2026-12-22T10:09:51.586Z",
+      "builtWith": {
+        "converter": "bsp-to-glb",
+        "revision": "7b7f7fc803b65e53791d3fc6eab04c0a2e355c6c",
+        "build": "7b7f7fc803b65e53791d3fc6eab04c0a2e355c6c+e379764e02",
+        "pipeline": 2,
+        "textureScale": 0.5,
+        "textureLimit": 1024,
+        "propTextureSize": 512
+      },
+      "skybox": "sky_jungle_01",
+      "mapJson": {
+        "sha256": "928a25389be204a012c4bb1897e075d82dc1868f0cb5ea30a0e963f096260061",
+        "bytes": 30150
+      },
+      "files": 438,
+      "bytes": 26127125
+    },
     "pl_bumblefumble": {
       "bspSha256": "f3bac9746a8da84784ca6c5a29cb487d4de3b59ca8e79b06150bf1e5d162c007",
       "bspBytes": 38199848,
@@ -3467,6 +3698,27 @@
       "files": 352,
       "bytes": 19683641
     },
+    "plr_hightower": {
+      "bspSha256": "2dd94a5364e086aacbb6c96138f135f77b70224767edbeac7bae7a5eaaebc852",
+      "bspBytes": 48498836,
+      "builtAt": "2026-12-22T10:04:09.128Z",
+      "builtWith": {
+        "converter": "bsp-to-glb",
+        "revision": "7b7f7fc803b65e53791d3fc6eab04c0a2e355c6c",
+        "build": "7b7f7fc803b65e53791d3fc6eab04c0a2e355c6c+e379764e02",
+        "pipeline": 2,
+        "textureScale": 0.5,
+        "textureLimit": 1024,
+        "propTextureSize": 512
+      },
+      "skybox": "sky_badlands_01",
+      "mapJson": {
+        "sha256": "34628f32f0dbe3b2c7ee4a4ce960a4eec1e084e67e5db559f4acf7a398aa0299",
+        "bytes": 23126
+      },
+      "files": 323,
+      "bytes": 14945251
+    },
     "plr_hightower_event": {
       "bspSha256": "f4202cec56c30379740b6d4f3166486d42113e7d872018984e4e98948085acef",
       "bspBytes": 21895223,
@@ -3592,6 +3844,27 @@
       },
       "files": 277,
       "bytes": 15046839
+    },
+    "ultiduo_badlands_b1": {
+      "bspSha256": "bb200de63c5321a4b6daeb5692b99581ff32f1c22e2a16f5f0d8626d273dd9c5",
+      "bspBytes": 51390324,
+      "builtAt": "2026-12-22T10:02:41.747Z",
+      "builtWith": {
+        "converter": "bsp-to-glb",
+        "revision": "7b7f7fc803b65e53791d3fc6eab04c0a2e355c6c",
+        "build": "7b7f7fc803b65e53791d3fc6eab04c0a2e355c6c+e379764e02",
+        "pipeline": 2,
+        "textureScale": 0.5,
+        "textureLimit": 1024,
+        "propTextureSize": 512
+      },
+      "skybox": "sky_badlands_01",
+      "mapJson": {
+        "sha256": "ee5b8d08e49dcaaca0a5d4950744aa34c694768bced3bb338cff7a1e3043e378",
+        "bytes": 13510
+      },
+      "files": 206,
+      "bytes": 14285244
     },
     "ultiduo_baloo": {
       "bspSha256": "0e41c564d9bdcad1497fd4b9b862a95968fc039e96f0de20c1f719636498f067",
@@ -3803,6 +4076,27 @@
       "files": 176,
       "bytes": 8986794
     },
+    "ultiduo_ozf_r": {
+      "bspSha256": "b65aedb0c8ff79c793d8dba46097ce904d7c82b8bc52767d6f41ff29cb225d80",
+      "bspBytes": 13629837,
+      "builtAt": "2026-12-22T10:05:35.656Z",
+      "builtWith": {
+        "converter": "bsp-to-glb",
+        "revision": "7b7f7fc803b65e53791d3fc6eab04c0a2e355c6c",
+        "build": "7b7f7fc803b65e53791d3fc6eab04c0a2e355c6c+e379764e02",
+        "pipeline": 2,
+        "textureScale": 0.5,
+        "textureLimit": 1024,
+        "propTextureSize": 512
+      },
+      "skybox": "sky_alpinestorm_01",
+      "mapJson": {
+        "sha256": "f501c267b2cc83e0ae0f064defc2aedba5aa52b4dd6de8c264ea104f85f1fec8",
+        "bytes": 7423
+      },
+      "files": 96,
+      "bytes": 6846838
+    },
     "ultiduo_process_f10": {
       "bspSha256": "e77c5cce851e87d4c88ccf037bcb665c838638901004e78804b104baa5a2d7a4",
       "bspBytes": 6079952,
@@ -3972,5 +4266,5 @@
       "bytes": 4318838
     }
   },
-  "updatedAt": "2026-11-25T13:39:46.853Z"
+  "updatedAt": "2026-12-22T11:50:16.086Z"
 }
